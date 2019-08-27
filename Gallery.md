@@ -8,6 +8,10 @@
 - [Game of the Year](https://gameoftheyear.withgoogle.com/) by Google
 - [Tsum Tsum](https://www.facebook.com/instantgames/333446833797834) by Game Closure for Disney
 - [Sorry I Have No Filter](https://sorryihavenofilter.com/pages/about/) by Sagmeister & Walsh
+- [USELESS](https://useless.london/) by Nice and Serious
+- [RUNN](http://vibertthio.com/runn/) by Vibert Thio
+- [Turing Tumble Simulator](https://jessecrossen.github.io/ttsim/) by Jesse Crossen
+- [36 Days of Type](https://36days.reflektor.digital/letter/G) by Reflektor Digital
 - [Paddle Force](https://flobotron.itch.io/paddle-force) by Flobotron
 - [Studio Revelé](https://studiorevele.com/) by Studio Revelé
 - [Pablo The Flamingo](http://pablotheflamingo.com/) by Nathan Gordon
