@@ -1,64 +1,71 @@
-> A list of projects that are using matter.js physics
+> A list of projects and papers that are using matter.js physics
 
-- [Les métamorphoses de Mr. Kalia](http://lab212.org/Les-metamorphoses-de-Mr-Kalia) by Lab212 for Google
-- [4ify](http://pauliescanlon.io/4ify-channel-4-rebrand-2/) by Supernatural for Channel 4
-- [Adobe Analytics Live Stream](http://adobefirehose.mediarain.com/) by Rain for Adobe
-- [Blood Sweat & Tools Interactive](http://bloodsweatandtools.discovery.ca/gamebench/) by Jam3 for Discovery
-- [Oracle OpenWorld Experiment](http://theappslab.com/2016/10/10/how-i-attended-oracle-openworld-2016/) by Ed Jones for Oracle
-- [Game of the Year](https://gameoftheyear.withgoogle.com/) by Google
-- [Tsum Tsum](https://www.facebook.com/instantgames/333446833797834) by Game Closure for Disney
-- [Sorry I Have No Filter](https://sorryihavenofilter.com/pages/about/) by Sagmeister & Walsh
+[Projects](#projects) ・ [Papers](#papers)
+
+### Projects
+
+- [Patrick Heng](https://patrickheng.com/) by Patrick Heng
 - [USELESS](https://useless.london/) by Nice and Serious
+- [Secret 7](https://secret-7.com/) by Goodness
+- [New Company](https://www.new.company/) by New Company
+- [Game of The Year](https://gameoftheyear.withgoogle.com/) by Google
+- [Pablo The Flamingo](https://pablotheflamingo.com/) by Nathan Gordon
+- [Les métamorphoses de Mr. Kalia](https://lab212.org/oeuvres/2:art/18/Les-metamorphoses-de-Mr-Kalia) by Lab212
+- [Phaser](https://phaser.io/) by Photon Storm
+- [Sorry I Have No Filter](https://sorryihavenofilter.com/pages/about/) by Jessica Walsh
+- [Fuse](https://fuse.blog/) by Fuse
+- [Glyphfinder](https://www.glyphfinder.com/) by überdosis
+- [Isolation](https://isolation.is/postcards/my-week) by sabato studio
+- [2020 Wrapped](https://2020.byspotify.com/) by Active Theory for Spotify
+- [@nyt_first_said visualization](https://maxbittker.github.io/clear-pipes/) by Max Bittker
+- [Standards](https://standards.site/) by Standards Manual
+- [G!theimagineers](https://www.gtheimagineers.com/en.html) by index studio
+- [Innotech](https://www.innotech.pt/) by Innotech
+- [Quadplay](https://github.com/morgan3d/quadplay) by Morgan McGuire
+- [Hex Engine](https://github.com/suchipi/hex-engine) by Lily Scott
+- [Cannes](https://cannes.gumgum.com/) by GumGum
+- [Explorable Physics](https://landgreen.github.io/physics/) by landgreen
+- [Genetic Playground](https://theochampion.github.io/genetic-playground/) by Théo Champion
+- [Adobe Analytics Live Stream](http://adobefirehose.mediarain.com/) by Rain for Adobe
+- [Oracle OpenWorld Experiment](http://theappslab.com/2016/10/10/how-i-attended-oracle-openworld-2016/) by Ed Jones for Oracle
+- [Tsum Tsum](https://lol.disney.com/games/tsum-tsum-app) by Disney
 - [RUNN](http://vibertthio.com/runn/) by Vibert Thio
 - [Turing Tumble Simulator](https://jessecrossen.github.io/ttsim/) by Jesse Crossen
 - [36 Days of Type](https://36days.reflektor.digital/letter/G) by Reflektor Digital
 - [Paddle Force](https://flobotron.itch.io/paddle-force) by Flobotron
 - [Studio Revelé](https://studiorevele.com/) by Studio Revelé
-- [Pablo The Flamingo](http://pablotheflamingo.com/) by Nathan Gordon
-- [SOLACE](http://www.rememberspook.com/) by Evan Boehm for Nexus Interactive Arts
+- [SOLACE](https://nexusstudios.com/work/solace/) by Evan Boehm for Nexus Interactive Arts
 - [masQueLaCara](https://medium.com/@zachlieberman/m%C3%A1s-que-la-cara-overview-48331a0202c0) by Zach Lieberman for Art Blocks Houston
 - [Les Animals](https://lesanimals.digital/#/a-propos) by Les Animals
-- [Analytica Projects](http://analyticaprojects.com/) by Analytica Alimentaria
+- [Analytica Projects](http://projects.analytica.international/) by Analytica Alimentaria
 - [Matter App](https://matterapp.com/) by Matter
 - [DAN PARIS](https://dan.paris/about) by DAN PARIS
 - [Computerized Forms](http://computerizedforms.com/our-place-studio-andy-rantzen/) by Daniel Givens
-- [MASSIVE ART](https://www.massiveart.com/) by MASSIVE ART
-- [Tendril](https://tendril.ca/) by Tendril
-- [Moving Image](http://movingimage.kr/en) by Arko Art Center
+- [MASSIVE ART](https://www.massiveart.com/ueber-uns) by MASSIVE ART
 - [Figma Physics](https://rsms.me/fun/ffysics/) by Rasmus Andersson
 - [Cedric Pereira](https://www.cedricpereira.com/) by Cedric Pereira
 - [Timothée Roussilhe](http://timroussilhe.com/) by Timothée Roussilhe
-- [BrickIt](http://apps.chenjingcheng.com/brickit/) by Chen Jingcheng
 - [Help Santa](http://helpsanta.panic.lv/) by WARP for Panic
-- [Overbount](http://overbount.me/) by Lynxerious
-- [Habemus](https://habemus.io/) by Habemus
 - [IsJackWild](http://www.isjackwild.com/) by Jack Wild
 - [Multiplayer Pool](https://libertylocked.me) by Wenchao Wang
-- [Falling Balls + DQN](http://web.sfc.keio.ac.jp/~t15704yn/falling/index.html) by seann999
 - [Goblins and Grottos](http://store.steampowered.com/app/389190) by Psychic Software
-- [#GIFMYLIVE](http://bonhommeparis.com/en/projects/arte-gifmylive) by Bonhomme for Arte
+- [#GIFMYLIVE](https://bonhommeparis.com/en/arte-gifmylive/) by Bonhomme for Arte
 - [Hype](http://tumult.com/hype/pro/) by Tumult
 - [Visual Chemical Engineering](http://visualchemeng.com/) by Andrew D. McGuire
 - [Carbure Digital Workshop](http://carbure.co/) by Carbure
-- [Department](https://department.se/) by Department
 - [Twitterpile](https://www.twitterpile.net/) by Liam Butler
-- [Splash Brothers](http://jambert.co/splash.html) by Joseph Lambert
 - [Air Hockey AI](https://github.com/wybiral/air-hockey) by Davy Wybiral
 - [Magic Keyboard](http://magickeyboard.io/) by Feross
 - [Obie Awards](http://www.obieawards.com/2016-splash/) by Athletics
-- [Leg Work Studio](http://www.legworkstudio.com/home/recognition) by Leg Work
-- [Snowdrop](http://antique-dealer-duck-43581.bitballoon.com/) by Kenneth Cooney
 - [Trophy Smasher](http://grindselect.com/trophy/game) by Kyle Stetz for Grind Select
 - [Pelada](https://gabrielmfadt.wordpress.com/tag/matter-js/) by Gabriel Gianordoli
 - [Labyrinth Game](https://vine.co/v/OjYTwi1gdB1) by Jaume Sanchez Elias
 - [Powermate and Physics](https://vine.co/v/OjXaEzivvJe) by Jaume Sanchez Elias
 - [React Game Kit](https://github.com/FormidableLabs/react-game-kit) by Formidable Labs
 - [Stage.js](http://piqnt.com/stage.js/) by Piqnt
-- [Apple Day](http://www.wearesupernatural.com/2015/10/21/does-physics-matter-js/) by Supernatural
 - [DEO's Love Greeting](http://love.deo.se/) by Kvartetten DEO
 - [Crafty Matter](https://github.com/demipel8/craftymatter) by Demi - Alvaro Martinez de Miguel
 - [Typescript Bindings](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/matter-js) by DefinitelyTyped
-- [Paper.js + Matter.js](http://superblob.org/) by Andrei Antonescu
 - [Matter.js in Tizen](https://developer.tizen.org/community/tip-tech/matter.js-2d-physics-library-tizen) by Bartłomiej Bartel
 - [Santa Workout](http://christmasexperiments.com/experiments/5) by Bruno Simon
 - [Happy New Year](http://www.dvtk.us/projets/misc-happynewyear/index.html) by DVTK for Kenzo Paris
@@ -72,9 +79,9 @@ by Michael Chang, Tomer Ullman, Antonio Torralba and Joshua B. Tenenbaum
 - [Evolutionary Design of Mechanical Linkages](https://canvas.harvard.edu/files/2030972/download?download_frd=1&verifier=WLwW02l7ae7qin8hgxyOg0nzCP2xrfocXdv2oX7C)  
 by Amanda Ghassaei, Joy Ming
 - [Server-Side Type Profiling for Optimizing
-Client-Side JavaScript Engines](https://www.cs.ucsb.edu/~mkedlaya/DLS15.pdf)  
+Client-Side JavaScript Engines](https://sites.cs.ucsb.edu/~benh/research/papers/kedlaya15server.pdf)  
 by Madhukar N. Kedlaya, Behnam Robatmili, Ben Hardekopf
-- [Shorter Wait Times: The Effects of Various Loading Screens on Perceived Performance](http://infosci.cornell.edu/sites/default/files/chi_perceived_performance.pdf)  
+- [Shorter Wait Times: The Effects of Various Loading Screens on Perceived Performance](https://hohenstein.infosci.cornell.edu/files/lbw0205-hohenstein.pdf)  
 by Jess Hohenstein, Hani Khan, Kramer Canfield, Sam Tung, Rocio Perez Cano 
 - [Usage of Physics Engines for UI Design in NexusUI](http://eecs.qmul.ac.uk/~keno/65.pdf)  
 by Chase Mitchusson, Anthony T. Marasco, Jesse Allison
@@ -82,3 +89,7 @@ by Chase Mitchusson, Anthony T. Marasco, Jesse Allison
 by Buš, Peter and Treyer, Lukas and Tartar, Ayça
 - [Orbital Construction: Swarms of Simple Robots Building Enclosures](https://ieeexplore.ieee.org/abstract/document/8599547)  
 by Andrew Vardy
+- [Digital Suprematism Using Internet Browsers as a New Architectonic Medium](http://cumincad.scix.net/data/works/att/acadia19_278.pdf)  
+by Galo Cañizares
+- [Learning to build physical structures better over time](https://cogsci.mindmodeling.org/2020/papers/0024/0024.pdf)  
+by Will McCarthy, David Kirsh, Judith Fan
