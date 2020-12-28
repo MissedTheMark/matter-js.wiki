@@ -24,6 +24,10 @@
 - [Matter.js - a 2D physics library in Tizen](https://developer.tizen.org/community/tip-tech/matter.js-2d-physics-library-tizen) by Tizen
 - [Matter.js – The Basics for Developing Games](https://www.gamedevelopment.blog/matter-js-basics-developing-games/) by Game Development Blog
 - [Matter.js for Beginners](https://medium.com/@michaelsmykowski/balling-with-matter-js-ff567d2eabf4#.gno2bwig0) by Michael Smykowski
+- [React hooks and Matter.js](https://paulie.dev/posts/2020/08/react-hooks-and-matter-js/) by Paul Scanlon
+- [Object Pooling in Phaser 3 with Matter Physics](https://blog.ourcade.co/posts/2020/phaser-3-optimization-object-pool-matter-js-physics/) by Tommy Leung
+- [Practical Guide to Matter Physics Collision Filtering in Phaser 3](https://blog.ourcade.co/posts/2020/phaser-3-matter-physics-collision-filter/) by Tommy Leung
+- [Moving Platforms with Matter Physics in Phaser 3](https://blog.ourcade.co/posts/2020/phaser-3-matter-physics-moving-platforms/) by Tommy Leung
 
 For more info on learning Matter.js, see
 
