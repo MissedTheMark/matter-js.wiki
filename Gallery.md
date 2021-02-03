@@ -19,6 +19,7 @@
 - [2020 Wrapped](https://2020.byspotify.com/) by Active Theory for Spotify
 - [@nyt_first_said visualization](https://maxbittker.github.io/clear-pipes/) by Max Bittker
 - [Standards](https://standards.site/) by Standards Manual
+- [fanfanfan](https://fanfan.fan/info/) by fanfanfan
 - [G!theimagineers](https://www.gtheimagineers.com/en.html) by index studio
 - [Innotech](https://www.innotech.pt/) by Innotech
 - [Quadplay](https://github.com/morgan3d/quadplay) by Morgan McGuire
