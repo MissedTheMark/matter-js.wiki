@@ -19,6 +19,7 @@
 - [2020 Wrapped](https://2020.byspotify.com/) by Active Theory for Spotify
 - [@nyt_first_said visualization](https://maxbittker.github.io/clear-pipes/) by Max Bittker
 - [Standards](https://standards.site/) by Standards Manual
+- [Adrien Laurent](https://adrienlaurent.fr/project/tesla-x-spotify/) by Adrien Laurent
 - [fanfanfan](https://fanfan.fan/info/) by fanfanfan
 - [The Art of Critique](https://theartofcritique.rietveldacademie.nl/) by Gerrit Rietveld Academie
 - [G!theimagineers](https://www.gtheimagineers.com/en.html) by index studio
