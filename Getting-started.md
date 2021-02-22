@@ -7,17 +7,14 @@
 
 ### Install
 
-Download the [edge build (master)](https://github.com/liabru/matter-js/blob/master/build/matter.js) or get a [stable release](https://github.com/liabru/matter-js/releases) and include the script in your web page:
+Download the [latest build](https://github.com/liabru/matter-js/tree/master/build) or get a [release version](https://github.com/liabru/matter-js/releases) and include the script in your web page e.g.
 
 ```html
 <script src="matter.js"></script>
 ```
 
-For the latest features try the [edge version (master)](https://raw.github.com/liabru/matter-js/master/build/matter.js), but it may not be fully stable.
+You can also install using the package manager [npm](https://www.npmjs.org/package/matter-js)
 
-You can also install using the package managers [Bower](http://bower.io/search/?q=matter-js) and [NPM](https://www.npmjs.org/package/matter-js).
-
-    bower install matter-js
     npm install matter-js
 
 ### Usage example
