@@ -18,6 +18,7 @@
 - [Isolation](https://isolation.is/postcards/my-week) by sabato studio
 - [2020 Wrapped](https://2020.byspotify.com/) by Active Theory for Spotify
 - [@nyt_first_said visualization](https://maxbittker.github.io/clear-pipes/) by Max Bittker
+- [UX Misconceptions](https://10ideesrecuesenuxdesign.castoretpollux.com/en/) by Castoret & Pollux
 - [Menu Durable](https://menudurable.ca/en/) by Nourish
 - [Standards](https://standards.site/) by Standards Manual
 - [Adrien Laurent](https://adrienlaurent.fr/project/tesla-x-spotify/) by Adrien Laurent
