@@ -16,6 +16,8 @@
 - [Fuse](https://fuse.blog/) by Fuse
 - [Glyphfinder](https://www.glyphfinder.com/) by überdosis
 - [Isolation](https://isolation.is/postcards/my-week) by sabato studio
+- [Angus Chiang](https://www.anguschiang.com/) by Angus Chiang
+- [BEP](https://bep.life/) by Studio Freight
 - [2020 Wrapped](https://2020.byspotify.com/) by Active Theory for Spotify
 - [@nyt_first_said visualization](https://maxbittker.github.io/clear-pipes/) by Max Bittker
 - [UX Misconceptions](https://10ideesrecuesenuxdesign.castoretpollux.com/en/) by Castoret & Pollux
