@@ -28,6 +28,7 @@
 - [Object Pooling in Phaser 3 with Matter Physics](https://blog.ourcade.co/posts/2020/phaser-3-optimization-object-pool-matter-js-physics/) by Tommy Leung
 - [Practical Guide to Matter Physics Collision Filtering in Phaser 3](https://blog.ourcade.co/posts/2020/phaser-3-matter-physics-collision-filter/) by Tommy Leung
 - [Moving Platforms with Matter Physics in Phaser 3](https://blog.ourcade.co/posts/2020/phaser-3-matter-physics-moving-platforms/) by Tommy Leung
+- [Wobbly 2D Physics with Matter.js and Paper.js](https://www.youtube.com/watch?v=2JKEkcjF1aA) by Yuri Artyukh
 
 For more info on learning Matter.js, see
 
