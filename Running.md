@@ -41,16 +41,17 @@ See the documentation for [Matter.Runner](http://brm.io/matter-js/docs/classes/R
 
 #### Usage
 
-The simplest way is to use the `Engine.run` helper:
+The simplest way is to use the `Runner.run` helper:
 
 ```js
 var engine = Engine.create();
-Engine.run(engine);
+Runner.run(engine);
 ```
 
-Alternatively you can create a runner directly:
+Alternatively you can create the runner first:
 
 ```js
+var engine = Engine.create();
 var runner = Runner.create();
 Runner.run(runner, engine);
 ```
