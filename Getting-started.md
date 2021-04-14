@@ -25,6 +25,7 @@ The following is a minimal example using the built in renderer and runner to get
 // module aliases
 var Engine = Matter.Engine,
     Render = Matter.Render,
+    Runner = Matter.Runner,
     Bodies = Matter.Bodies,
     Composite = Matter.Composite;
 
@@ -45,11 +46,14 @@ var ground = Bodies.rectangle(400, 610, 810, 60, { isStatic: true });
 // add all of the bodies to the world
 Composite.add(engine.world, [boxA, boxB, ground]);
 
-// run the engine
-Engine.run(engine);
-
 // run the renderer
 Render.run(render);
+
+// create runner
+var runner = Runner.create();
+
+// run the engine
+Runner.run(runner, engine);
 ```
 
 Include the above script into a page that has Matter.js installed and then open the page in your browser. Make sure the script is at the bottom of the page (or called on the window load event, or after DOM is ready).
