@@ -32,6 +32,7 @@
 - [Hex Engine](https://github.com/suchipi/hex-engine) by Lily Scott
 - [Cannes](https://cannes.gumgum.com/) by GumGum
 - [Explorable Physics](https://landgreen.github.io/physics/) by landgreen
+- [Slime LOL](https://slime.lol) by slime.lol
 - [Genetic Playground](https://theochampion.github.io/genetic-playground/) by Théo Champion
 - [Adobe Analytics Live Stream](http://adobefirehose.mediarain.com/) by Rain for Adobe
 - [Oracle OpenWorld Experiment](http://theappslab.com/2016/10/10/how-i-attended-oracle-openworld-2016/) by Ed Jones for Oracle
