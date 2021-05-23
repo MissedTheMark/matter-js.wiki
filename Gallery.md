@@ -25,6 +25,7 @@
 - [Standards](https://standards.site/) by Standards Manual
 - [Adrien Laurent](https://adrienlaurent.fr/project/tesla-x-spotify/) by Adrien Laurent
 - [fanfanfan](https://fanfan.fan/info/) by fanfanfan
+- [Sabato Studio](https://sabato.studio/) by sabato studio
 - [The Art of Critique](https://theartofcritique.rietveldacademie.nl/) by Gerrit Rietveld Academie
 - [G!theimagineers](https://www.gtheimagineers.com/en.html) by index studio
 - [Innotech](https://www.innotech.pt/) by Innotech
