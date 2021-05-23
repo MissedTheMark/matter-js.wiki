@@ -16,6 +16,7 @@
 - [Fuse](https://fuse.blog/) by Fuse
 - [Glyphfinder](https://www.glyphfinder.com/) by überdosis
 - [Isolation](https://isolation.is/postcards/my-week) by sabato studio
+- [Jonny McLaughlin](https://jonny.wtf/) by Jonny McLaughlin
 - [Angus Chiang](https://www.anguschiang.com/) by Angus Chiang
 - [BEP](https://bep.life/) by Studio Freight
 - [2020 Wrapped](https://2020.byspotify.com/) by Active Theory for Spotify
