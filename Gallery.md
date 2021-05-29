@@ -10,12 +10,15 @@
 - [New Company](https://www.new.company/) by New Company
 - [Game of The Year](https://gameoftheyear.withgoogle.com/) by Google
 - [Pablo The Flamingo](https://pablotheflamingo.com/) by Nathan Gordon
+- [Cavendish Arts Science](https://www.cavendish-artscience.org.uk/) by University of Cambridge
 - [Les métamorphoses de Mr. Kalia](https://lab212.org/oeuvres/2:art/18/Les-metamorphoses-de-Mr-Kalia) by Lab212
 - [Phaser](https://phaser.io/) by Photon Storm
 - [Sorry I Have No Filter](https://sorryihavenofilter.com/pages/about/) by Jessica Walsh
 - [Fuse](https://fuse.blog/) by Fuse
 - [Glyphfinder](https://www.glyphfinder.com/) by überdosis
 - [Isolation](https://isolation.is/postcards/my-week) by sabato studio
+- [Bienal de Ilustración](https://bienaldeilustracion.com/en/finalistas) by Pictoline
+- [Cross-Border Journalism Playbook](https://playbook.n-ost.org/) by n-ost
 - [Jonny McLaughlin](https://jonny.wtf/) by Jonny McLaughlin
 - [Angus Chiang](https://www.anguschiang.com/) by Angus Chiang
 - [BEP](https://bep.life/) by Studio Freight
