@@ -106,3 +106,7 @@ by Andrew Vardy
 by Galo Cañizares
 - [Learning to build physical structures better over time](https://cogsci.mindmodeling.org/2020/papers/0024/0024.pdf)  
 by Will McCarthy, David Kirsh, Judith Fan
+- [Communicating uncertain beliefs with conditionals: Probabilistic modeling and experimental data](https://www.home.uni-osnabrueck.de/michfranke/Papers/GrusdtFranke_2021_Communicating%20uncertain%20beliefs%20with%20conditionals1.pdf)  
+by Britta Grusdt, Michael Franke
+- [A Game Engine Designed to Simplify 2D Video Game Development](http://repositori.uji.es/xmlui/bitstream/handle/10234/187462/68642.pdf?sequence=1&isAllowed=y)  
+by Miguel Chover, Carlos Marín, Cristina Rebollo, Inmaculada Remolar
