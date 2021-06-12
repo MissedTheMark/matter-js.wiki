@@ -7,7 +7,7 @@
 - [Patrick Heng](https://patrickheng.com/) by Patrick Heng
 - [USELESS](https://useless.london/) by Nice and Serious
 - [Secret 7](https://secret-7.com/) by Goodness
-- [New Company](https://www.new.company/) by New Company
+- [New Company](https://web.archive.org/web/20201206015521if_/https://www.new.company/) by New Company
 - [Game of The Year](https://gameoftheyear.withgoogle.com/) by Google
 - [Pablo The Flamingo](https://pablotheflamingo.com/) by Nathan Gordon
 - [Cavendish Arts Science](https://www.cavendish-artscience.org.uk/) by University of Cambridge
