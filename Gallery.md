@@ -34,6 +34,7 @@
 - [G!theimagineers](https://www.gtheimagineers.com/en.html) by index studio
 - [Innotech](https://www.innotech.pt/) by Innotech
 - [Quadplay](https://github.com/morgan3d/quadplay) by Morgan McGuire
+- [Yvon's Springkussenverhuur](https://yvonsspringkussenverhuur.nl/) by Studio Deploy
 - [Hex Engine](https://github.com/suchipi/hex-engine) by Lily Scott
 - [Cannes](https://cannes.gumgum.com/) by GumGum
 - [Explorable Physics](https://landgreen.github.io/physics/) by landgreen
