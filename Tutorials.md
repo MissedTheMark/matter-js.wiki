@@ -21,6 +21,7 @@
 - [Modular Game Worlds in Phaser 3 — Matter Physics Platformer](https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-5-matter-physics-platformer-d14d1f614557) by Michael Hadley
 - [JavaScript Physics with Matter.js](http://codersblock.com/blog/javascript-physics-with-matter-js/) by Will Boyd
 - [Pablo the Flamingo - Case study: The birth of a party animal](https://medium.com/@gordonnl/pablo-the-flamingo-75a21bf8ea12) by Nathan Gordon
+- [Walking AI: Simple Neural Network from Scratch](https://dev.to/i8sumpi/walking-ai-simple-neural-network-from-scratch-2f0n) by Kira L
 - [How to Simulate Gas Particles With Matter.js](https://compiled.ctl.columbia.edu/articles/how-to-simulate-gas-particles-with-matterjs/) by Nik Nyby
 - [Matter.js - a 2D physics library in Tizen](https://developer.tizen.org/community/tip-tech/matter.js-2d-physics-library-tizen) by Tizen
 - [Matter.js – The Basics for Developing Games](https://www.gamedevelopment.blog/matter-js-basics-developing-games/) by Game Development Blog
