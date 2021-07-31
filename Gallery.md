@@ -22,6 +22,7 @@
 - [Bienal de Ilustración](https://bienaldeilustracion.com/en/finalistas) by Pictoline
 - [Cross-Border Journalism Playbook](https://playbook.n-ost.org/) by n-ost
 - [Jonny McLaughlin](https://jonny.wtf/) by Jonny McLaughlin
+- [Romain Ré](https://www.romain.re/) by Romain Ré
 - [Angus Chiang](https://www.anguschiang.com/) by Angus Chiang
 - [BEP](https://bep.life/) by Studio Freight
 - [2020 Wrapped](https://2020.byspotify.com/) by Active Theory for Spotify
