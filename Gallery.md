@@ -114,3 +114,5 @@ by Will McCarthy, David Kirsh, Judith Fan
 by Britta Grusdt, Michael Franke
 - [A Game Engine Designed to Simplify 2D Video Game Development](http://repositori.uji.es/xmlui/bitstream/handle/10234/187462/68642.pdf?sequence=1&isAllowed=y)  
 by Miguel Chover, Carlos Marín, Cristina Rebollo, Inmaculada Remolar
+- [Automatic Centralized Control of Underactuated Large-scale Multi-robot Systems using a Generalized Coordinate Transformation](https://arxiv.org/pdf/2108.10153.pdf)  
+by Babak Salamat, Christopher Johannes Starck, Heiko Hamann
