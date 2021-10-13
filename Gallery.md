@@ -16,6 +16,7 @@
 - [Les métamorphoses de Mr. Kalia](https://lab212.org/oeuvres/2:art/18/Les-metamorphoses-de-Mr-Kalia) by Lab212
 - [Phaser](https://phaser.io/) by Photon Storm
 - [Sorry I Have No Filter](https://sorryihavenofilter.com/pages/about/) by Jessica Walsh
+- [Victoire Douy](https://victoiredouy.com/) by Victoire Douy & Patrick Heng
 - [Fuse](https://fuse.blog/) by Fuse
 - [Glyphfinder](https://www.glyphfinder.com/) by überdosis
 - [Isolation](https://isolation.is/postcards/my-week) by sabato studio
