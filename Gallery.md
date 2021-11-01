@@ -119,3 +119,8 @@ by Britta Grusdt, Michael Franke
 by Miguel Chover, Carlos Marín, Cristina Rebollo, Inmaculada Remolar
 - [Automatic Centralized Control of Underactuated Large-scale Multi-robot Systems using a Generalized Coordinate Transformation](https://arxiv.org/pdf/2108.10153.pdf)  
 by Babak Salamat, Christopher Johannes Starck, Heiko Hamann
+- [Roadkill: Nesting Laser-Cut Objects for Fast Assembly](https://dl.acm.org/doi/pdf/10.1145/3472749.3474799)  
+by Muhammad Abdullah, Romeo Sommerfeld, Laurenz Seidel, Jonas Noack, Ran Zhang, Thijs Roumen, Patrick Baudisch
+- [Rapid policy updating in human physical construction](https://cogtoolslab.github.io/pdf/mccarthy_ool_2020.pdf)  
+by Will McCarthy, Judith Fan
+
