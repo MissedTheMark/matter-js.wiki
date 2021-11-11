@@ -22,6 +22,8 @@
 - [Glyphfinder](https://www.glyphfinder.com/) by überdosis
 - [Isolation](https://isolation.is/postcards/my-week) by sabato studio
 - [Glossarie](https://glossarie.xyz/) by Exo Ape for Glossarie
+- [Mrs&Mr](https://www.mrsandmr.com/) by Mrs&Mr
+- [Circuito Sesc de Artes](https://circuito.sescsp.org.br/) by Sesc
 - [Bienal de Ilustración](https://bienaldeilustracion.com/en/finalistas) by Pictoline
 - [Festival internazionale di narrazione](https://www.festivaldinarrazione.ch/) by 0x000
 - [Cross-Border Journalism Playbook](https://playbook.n-ost.org/) by n-ost
