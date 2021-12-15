@@ -17,6 +17,10 @@ You can also install using the package manager [npm](https://www.npmjs.org/packa
 
     npm install matter-js
 
+### Webpack
+
+Some [webpack](https://webpack.js.org/) configs including the default may impact your project's performance during development, for a solution see [issue](https://github.com/liabru/matter-js/issues/1001).
+
 ### Usage example
 
 The following is a minimal example using the built in renderer and runner to get you started:
