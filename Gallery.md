@@ -19,6 +19,10 @@
 - [Sorry I Have No Filter](https://sorryihavenofilter.com/pages/about/) by Jessica Walsh
 - [Victoire Douy](https://victoiredouy.com/) by Victoire Douy & Patrick Heng
 - [Fuse](https://fuse.blog/) by Fuse
+- [BDCC Inicio](https://basquedcc.euskadi.eus/) by Basque District Of Culture And Creativity
+- [Goodkids Playground](https://www.goodkidsagency.com/playground) by Goodkids
+- [Space Type Generator](https://spacetypegenerator.com/clutter.html) by kielm
+- [Palazzo Monti](https://palazzomonti.org/) by Palazzo Monti
 - [Glyphfinder](https://www.glyphfinder.com/) by überdosis
 - [Isolation](https://isolation.is/postcards/my-week) by sabato studio
 - [Glossarie](https://glossarie.xyz/) by Exo Ape for Glossarie
