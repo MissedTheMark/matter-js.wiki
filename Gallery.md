@@ -15,6 +15,7 @@
 - [Dunk Dot Biz](https://dunk.biz/) by MSCHF
 - [Centre Chorégraphique National de Caen en Normandie](https://2021.ccncn.eu/) by Murmure
 - [Les métamorphoses de Mr. Kalia](https://lab212.org/oeuvres/2:art/18/Les-metamorphoses-de-Mr-Kalia) by Lab212
+- [Fashion Industry Environmental Impact](https://www.bloomberg.com/graphics/2022-fashion-industry-environmental-impact/) by Bloomberg
 - [Phaser](https://phaser.io/) by Photon Storm
 - [Sorry I Have No Filter](https://sorryihavenofilter.com/pages/about/) by Jessica Walsh
 - [Victoire Douy](https://victoiredouy.com/) by Victoire Douy & Patrick Heng
@@ -131,4 +132,4 @@ by Babak Salamat, Christopher Johannes Starck, Heiko Hamann
 by Muhammad Abdullah, Romeo Sommerfeld, Laurenz Seidel, Jonas Noack, Ran Zhang, Thijs Roumen, Patrick Baudisch
 - [Rapid policy updating in human physical construction](https://cogtoolslab.github.io/pdf/mccarthy_ool_2020.pdf)  
 by Will McCarthy, Judith Fan
-
+- [Communicating uncertain beliefs with conditionals: Probabilistic modeling and experimental data] by Britta Grusdt and Michael Franke
