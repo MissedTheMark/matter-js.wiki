@@ -132,4 +132,4 @@ by Babak Salamat, Christopher Johannes Starck, Heiko Hamann
 by Muhammad Abdullah, Romeo Sommerfeld, Laurenz Seidel, Jonas Noack, Ran Zhang, Thijs Roumen, Patrick Baudisch
 - [Rapid policy updating in human physical construction](https://cogtoolslab.github.io/pdf/mccarthy_ool_2020.pdf)  
 by Will McCarthy, Judith Fan
-- [Communicating uncertain beliefs with conditionals: Probabilistic modeling and experimental data] by Britta Grusdt and Michael Franke
+- [Communicating uncertain beliefs with conditionals: Probabilistic modeling and experimental data](https://www.home.uni-osnabrueck.de/michfranke/Papers/GrusdtFranke_2021_Communicating%20uncertain%20beliefs%20with%20conditionals1.pdf) by Britta Grusdt and Michael Franke
