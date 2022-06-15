@@ -23,6 +23,7 @@
 - [Fuse](https://fuse.blog/) by Fuse
 - [BDCC Inicio](https://basquedcc.euskadi.eus/) by Basque District Of Culture And Creativity
 - [Goodkids Playground](https://www.goodkidsagency.com/playground) by Goodkids
+- [Boxel 3D](https://chrome.google.com/webstore/detail/boxel-3d/mjjgmlmpeaikcaajghilhnioimmaibon) by Doppler Creative
 - [Space Type Generator](https://spacetypegenerator.com/clutter.html) by kielm
 - [Groovin The Moo](https://gtm.net.au/) by Cattleyard
 - [Palazzo Monti](https://palazzomonti.org/) by Palazzo Monti
