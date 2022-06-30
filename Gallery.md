@@ -14,6 +14,7 @@
 - [RCA2021](https://2021.rca.ac.uk/) by MTJ for Royal College of Art
 - [Dunk Dot Biz](https://dunk.biz/) by MSCHF
 - [Colors](https://colors.withgoogle.com/) by Google Design Studio
+- [The Creative Study](https://creativestudy.aufi.com/) by Aufi
 - [Centre Chorégraphique National de Caen en Normandie](https://2021.ccncn.eu/) by Murmure
 - [Les métamorphoses de Mr. Kalia](https://lab212.org/oeuvres/2:art/18/Les-metamorphoses-de-Mr-Kalia) by Lab212
 - [Fashion Industry Environmental Impact](https://www.bloomberg.com/graphics/2022-fashion-industry-environmental-impact/) by Bloomberg
