@@ -12,6 +12,7 @@
 - [Pablo The Flamingo](https://pablotheflamingo.com/) by Nathan Gordon
 - [Cavendish Arts Science](https://www.cavendish-artscience.org.uk/) by University of Cambridge
 - [RCA2021](https://2021.rca.ac.uk/) by MTJ for Royal College of Art
+- [Ideas Report '22](https://wetransfer.com/ideas-report/2022) by WeTransfer
 - [Dunk Dot Biz](https://dunk.biz/) by MSCHF
 - [Colors](https://colors.withgoogle.com/) by Google Design Studio
 - [The Creative Study](https://creativestudy.aufi.com/) by Aufi
