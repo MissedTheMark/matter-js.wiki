@@ -3,7 +3,7 @@
 [Projects](#projects) ・ [Papers](#papers) ・ [Community](https://github.com/liabru/matter-js/wiki#community)
 
 ### Projects
-
+- [labs.google](https://labs.google/) by Google
 - [Patrick Heng](https://patrickheng.com/) by Patrick Heng
 - [USELESS](https://useless.london/) by Nice and Serious
 - [Secret 7](https://secret-7.com/) by Goodness
