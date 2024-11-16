@@ -3,6 +3,7 @@
 [Projects](#projects) ・ [Papers](#papers) ・ [Community](https://github.com/liabru/matter-js/wiki#community)
 
 ### Projects
+- [Half-Life<sup>2</sup> 20th Anniversary Website](https://x.com/Drew_Gottlieb/status/1857565197977923657) by Valve
 - [labs.google](https://labs.google/) by Google
 - [Patrick Heng](https://patrickheng.com/) by Patrick Heng
 - [USELESS](https://useless.london/) by Nice and Serious
